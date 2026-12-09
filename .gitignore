@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Next.js and build output
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# Test output
+coverage/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment and secrets
+.env
+.env*.local
+*.pem
+
+# Hosting
+.vercel
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Local tooling
+.mcp.json
+.claude/
+
+# Raw voice recordings, before `pnpm --filter @souty/pwa voice import`
+voice-raw/
+
+# Local data: videos, recordings and training material are never committed
+data/
+*.mp4

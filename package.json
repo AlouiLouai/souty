@@ -1,0 +1,21 @@
+{
+  "name": "souty",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Souty (صوتي): the sign-to-speech PWA and its shared packages.",
+  "packageManager": "pnpm@10.18.3",
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @souty/pwa dev",
+    "build": "pnpm --filter @souty/pwa build",
+    "lint": "pnpm -r --if-present run lint",
+    "typecheck": "pnpm -r --if-present run typecheck",
+    "test": "pnpm -r --if-present run test",
+    "check": "pnpm lint && pnpm typecheck && pnpm test"
+  },
+  "devDependencies": {
+    "typescript": "catalog:"
+  }
+}
